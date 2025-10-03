@@ -1,0 +1,14 @@
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\bin\Debug\net9.0\PrinciplesDemoApp.exe
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\bin\Debug\net9.0\PrinciplesDemoApp.deps.json
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\bin\Debug\net9.0\PrinciplesDemoApp.runtimeconfig.json
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\bin\Debug\net9.0\PrinciplesDemoApp.dll
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\bin\Debug\net9.0\PrinciplesDemoApp.pdb
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\PrinciplesDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\PrinciplesDemoApp.AssemblyInfoInputs.cache
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\PrinciplesDemoApp.AssemblyInfo.cs
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\PrinciplesDemoApp.csproj.CoreCompileInputs.cache
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\PrinciplesDemoApp.dll
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\refint\PrinciplesDemoApp.dll
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\PrinciplesDemoApp.pdb
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\PrinciplesDemoApp.genruntimeconfig.cache
+C:\Users\Karolina\PrinciplesDemo\PrinciplesDemoApp\obj\Debug\net9.0\ref\PrinciplesDemoApp.dll
